@@ -1,0 +1,101 @@
+.d1{
+background-color: aqua;
+height: 150px;
+padding-top: 10px;
+margin: 0px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+text-align: center;
+}
+.p1{
+    color:red;
+    text-align: center;
+
+}
+.p2::first-line{
+    text-align:center;
+    color:red;
+
+}
+
+.p2{
+    text-align: center;
+    
+}
+.p2::first-letter{
+    font-size: 200px;
+    word-spacing: 10px;
+}
+.i1{
+    width: 200px;
+    margin-left: 850px;
+}
+.p3{
+    text-align: center;
+    font-weight: bolder;
+}
+.u1{
+ margin-left: 30px;
+}
+.p4{
+    text-align: center;
+    font-weight: bolder;
+}
+.d2{
+    border: 2px solid black;
+    display: inline-block;
+    height: 300px;
+    width: 200px;
+    border-radius: 5px;
+    text-align: center;
+    margin-left: 50px;
+}
+.d3{
+    border: 2px solid black;
+    display: inline-block;
+    height: 300px;
+    width: 200px;
+    border-radius: 5px;
+    text-align: center;
+    margin-left: 600px;
+}
+.d4{
+    
+    border: 2px solid black;
+    display: inline-block;
+    height: 300px;
+    width: 200px;
+    border-radius: 5px;
+    text-align: center;
+    margin-left: 550px;
+}
+.p5{
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top: 40px;
+}
+.t1{
+    border: 1px solid black;
+    width: 700px;
+    height: 150PX;
+    margin-left: 450px;
+    border-collapse: collapse;
+    text-align: center;
+}
+.p6::first-line{
+   
+    color: maroon;
+
+}
+.p6{
+    text-align: center;
+    text-decoration: underline;
+    margin-top: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: x-large;
+}
+.p7{
+    text-align: center;
+    color: rgb(161, 150, 52);
+    margin-top: 50px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
